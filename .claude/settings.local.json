@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(python -c \":*)",
+      "Bash(python:*)",
+      "Bash(mkdir -p order-service/cmd/order-service order-service/internal/domain order-service/internal/usecase order-service/internal/repository order-service/internal/transport/http order-service/internal/app order-service/migrations)",
+      "Bash(mkdir -p payment-service/cmd/payment-service payment-service/internal/domain payment-service/internal/usecase payment-service/internal/repository payment-service/internal/transport/http payment-service/internal/app payment-service/migrations)",
+      "Bash(go mod:*)",
+      "Bash(go get:*)",
+      "Bash(go build:*)",
+      "Bash(where psql:*)",
+      "Bash(where postgres:*)",
+      "Bash(where docker:*)",
+      "Bash(docker --version)",
+      "Bash(docker exec:*)",
+      "Bash(docker run:*)",
+      "Bash(go run:*)",
+      "Bash(curl -s http://localhost:8082/orders/7bca32c8-d344-4a4d-bb44-697c86338b37)",
+      "Bash(curl -s -X PATCH http://localhost:8082/orders/7bca32c8-d344-4a4d-bb44-697c86338b37/cancel)",
+      "Bash(zip -r \"C:/Users/Crews/Desktop/AP2_Assignment1_Nurassyl_Adildabek_SE-2408.zip\" order-service/cmd/ order-service/internal/ order-service/migrations/ order-service/go.mod order-service/go.sum payment-service/cmd/ payment-service/internal/ payment-service/migrations/ payment-service/go.mod payment-service/go.sum README.md)",
+      "Bash(go version:*)",
+      "Bash(docker-compose up:*)",
+      "Bash(netstat -ano)",
+      "Bash(docker-compose down:*)",
+      "Bash(docker ps:*)",
+      "Bash(taskkill //PID 17696 //F)",
+      "Bash(taskkill //PID 30512 //F)",
+      "Bash(docker-compose ps:*)",
+      "Bash(curl -s http://localhost:8082/orders/stats)"
+    ]
+  }
+}
